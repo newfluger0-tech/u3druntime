@@ -15,10 +15,10 @@ jobs:
       - name: Setup Theos
         uses: waruhachi/theos-action@v2.6.6
         with:
-          theos-dir: 'theos'
-          theos-src: 'https://github.com/theos/theos'
-          theos-sdks: 'https://github.com/theos/sdks'
-          theos-sdks-branch: 'master'
+          theos-src: 'theos/theos'
+          theos-branch: 'master'
+          sdks-src: 'theos/sdks'
+          sdks-branch: 'master'
 
       - name: Build dylib
         run: |
